@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload CSV</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+
+<h1>Upload Questions CSV</h1>
+
+<form action="/upload_csv" method="POST" enctype="multipart/form-data">
+
+    <input type="file" name="csv_file" accept=".csv">
+
+    <br><br>
+
+    <button type="submit">
+        Upload
+    </button>
+
+</form>
+
+</body>
+</html>

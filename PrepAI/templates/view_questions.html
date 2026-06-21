@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Questions</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='admin.css') }}">
+</head>
+
+<body>
+
+<h1>All Questions</h1>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Subject</th>
+    <th>Question</th>
+    <th>Action</th>
+</tr>
+
+{% for q in questions %}
+<tr>
+
+    <td>{{ q[0] }}</td>
+
+    <td>{{ q[1] }}</td>
+
+    <td>{{ q[2] }}</td>
+
+    <td>
+        <a href="/delete_question/{{ q[0] }}">
+            Delete
+        </a>
+    </td>
+
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

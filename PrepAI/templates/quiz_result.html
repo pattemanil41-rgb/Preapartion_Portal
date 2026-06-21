@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='quiz.css') }}">
+</head>
+<body>
+
+    <h1>Quiz Completed 🎉</h1>
+
+    <h2>Your Score</h2>
+
+    <p>
+        Correct Answers:
+        {{ score }}/{{ total }}
+    </p>
+
+    <p>
+        Percentage:
+        {{ percentage }}%
+    </p>
+
+    <a href="/Dashboard">
+        Back to Dashboard
+    </a>
+
+</body>
+</html>

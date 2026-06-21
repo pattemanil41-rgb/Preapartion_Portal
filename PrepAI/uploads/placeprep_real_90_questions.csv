@@ -1,0 +1,91 @@
+subject,difficulty,question,option1,option2,option3,option4,correct_answer
+Python,Easy,What is Python?,Programming Language,Database,OS,Browser,Programming Language
+Python,Easy,Which keyword defines a function?,def,func,define,function,def
+Python,Easy,Which data type stores True/False?,bool,int,str,list,bool
+Python,Easy,What is the output type of input()?,str,int,float,bool,str
+Python,Easy,Which symbol starts a comment?,#,//,/*,--,#
+Python,Easy,Which collection uses square brackets?,list,tuple,set,dict,list
+Python,Easy,Which function displays output?,print(),show(),display(),echo(),print()
+Python,Easy,Which loop repeats while a condition is true?,while,for,repeat,loop,while
+Python,Easy,Which keyword exits a loop?,break,stop,exit,return,break
+Python,Easy,Which function returns length?,len(),size(),count(),length(),len()
+Python,Medium,What does list.append() do?,Adds an item,Removes an item,Sorts list,Copies list,Adds an item
+Python,Medium,Which keyword handles exceptions?,try,catch,handle,except,try
+Python,Medium,What is a dictionary?,Key-value collection,Ordered text,Number type,Loop,Key-value collection
+Python,Medium,Which operator is used for exponentiation?,**,^,//,%%,**
+Python,Medium,What does range(5) generate?,0 to 4,1 to 5,0 to 5,1 to 4,0 to 4
+Python,Medium,Which method sorts a list?,sort(),order(),arrange(),sortedlist(),sort()
+Python,Medium,What does continue do?,Skips current iteration,Ends loop,Restarts program,Stops function,Skips current iteration
+Python,Medium,Which module works with JSON?,json,csv,numpy,math,json
+Python,Medium,What is tuple property?,Immutable,Mutable,Sorted,Numeric,Immutable
+Python,Medium,What is slicing used for?,Extract part of sequence,Delete variable,Create function,Import module,Extract part of sequence
+Python,Hard,What does map() return in Python 3?,Iterator,List,Tuple,String,Iterator
+Python,Hard,What is lambda?,Anonymous function,Loop,Class,Module,Anonymous function
+Python,Hard,Which keyword creates generator?,yield,return,gen,produce,yield
+Python,Hard,What is PEP 8?,Style Guide,Compiler,IDE,Library,Style Guide
+Python,Hard,What is inheritance?,Reuse class features,Delete class,Import module,Looping,Reuse class features
+Python,Hard,What is polymorphism?,Many forms of method,Variable type,Loop,Exception,Many forms of method
+Python,Hard,What does __init__ do?,Constructor,Destructor,Loop,Import,Constructor
+Python,Hard,Which package is used for data analysis?,pandas,tkinter,flask,pygame,pandas
+Python,Hard,What is Flask?,Python web framework,Database,Compiler,OS,Python web framework
+Python,Hard,Which keyword defines a class?,class,object,struct,define,class
+DBMS,Easy,DBMS stands for?,Database Management System,Data Backup System,Database Memory System,Data Management Server,Database Management System
+DBMS,Easy,Which language is used for DB queries?,SQL,HTML,Python,CSS,SQL
+DBMS,Easy,Which key uniquely identifies a row?,Primary Key,Foreign Key,Candidate Key,Composite Key,Primary Key
+DBMS,Easy,What does SQL stand for?,Structured Query Language,Simple Query Language,System Query Language,Server Query Language,Structured Query Language
+DBMS,Easy,Which command retrieves data?,SELECT,GET,SHOW,FETCH,SELECT
+DBMS,Easy,Which command inserts data?,INSERT,ADD,PUT,CREATE,INSERT
+DBMS,Easy,Which clause filters rows?,WHERE,ORDER BY,GROUP BY,HAVING,WHERE
+DBMS,Easy,Which command deletes rows?,DELETE,REMOVE,DROP,ERASE,DELETE
+DBMS,Easy,What is a table?,Collection of rows and columns,Database,Query,View,Collection of rows and columns
+DBMS,Easy,Which command modifies data?,UPDATE,CHANGE,MODIFY,ALTER,UPDATE
+DBMS,Medium,Foreign key is used for?,Relationship between tables,Sorting,Indexing,Security,Relationship between tables
+DBMS,Medium,What is normalization?,Reduce redundancy,Increase duplicates,Backup DB,Encryption,Reduce redundancy
+DBMS,Medium,1NF removes?,Repeating groups,Partial dependency,Transitive dependency,Nulls,Repeating groups
+DBMS,Medium,Which join returns matching rows?,INNER JOIN,LEFT JOIN,RIGHT JOIN,FULL JOIN,INNER JOIN
+DBMS,Medium,Which clause sorts records?,ORDER BY,GROUP BY,WHERE,HAVING,ORDER BY
+DBMS,Medium,What is a view?,Virtual table,Physical table,Index,Schema,Virtual table
+DBMS,Medium,What is DDL?,Data Definition Language,Data Delete Language,Data Display Language,Database Design Language,Data Definition Language
+DBMS,Medium,Which command removes a table?,DROP,DELETE,REMOVE,TRUNCATE,DROP
+DBMS,Medium,What is indexing used for?,Faster retrieval,Backup,Security,Normalization,Faster retrieval
+DBMS,Medium,What is a composite key?,Multiple columns key,Foreign key,Null key,Unique index,Multiple columns key
+DBMS,Hard,2NF removes?,Partial dependency,Transitive dependency,Repeating groups,Null values,Partial dependency
+DBMS,Hard,3NF removes?,Transitive dependency,Partial dependency,Duplicates,Indexes,Transitive dependency
+DBMS,Hard,ACID A stands for?,Atomicity,Accuracy,Access,Allocation,Atomicity
+DBMS,Hard,Deadlock occurs when?,Transactions wait forever,DB crashes,Index fails,Backup fails,Transactions wait forever
+DBMS,Hard,What is serializability?,Equivalent to serial execution,Backup method,Index type,Join type,Equivalent to serial execution
+DBMS,Hard,What is a trigger?,Auto-executed procedure,Table,View,Index,Auto-executed procedure
+DBMS,Hard,What is concurrency control?,Manage simultaneous transactions,Backup,Recovery,Encryption,Manage simultaneous transactions
+DBMS,Hard,Which lock allows reads only?,Shared Lock,Exclusive Lock,Deadlock,Binary Lock,Shared Lock
+DBMS,Hard,What is a cursor?,Row-by-row processing,Index,Constraint,Schema,Row-by-row processing
+DBMS,Hard,CAP theorem C stands for?,Consistency,Control,Connection,Capacity,Consistency
+Aptitude,Easy,20% of 200?,40,20,60,80,40
+Aptitude,Easy,25% of 100?,25,20,50,10,25
+Aptitude,Easy,Half of 90?,45,40,50,55,45
+Aptitude,Easy,15+25=?,40,35,45,50,40
+Aptitude,Easy,Square of 12?,144,124,121,132,144
+Aptitude,Easy,Cube of 3?,27,9,18,36,27
+Aptitude,Easy,100/4=?,25,20,40,50,25
+Aptitude,Easy,Average of 10 and 20?,15,10,20,25,15
+Aptitude,Easy,30% of 50?,15,10,20,25,15
+Aptitude,Easy,7*8=?,56,48,64,54,56
+Aptitude,Medium,A train travels 60 km/h for 5 hours. Distance?,300,250,350,400,300
+Aptitude,Medium,SI on ₹1000 at 10% for 2 years?,200,100,150,250,200
+Aptitude,Medium,"Average of 10,20,30?",20,10,30,40,20
+Aptitude,Medium,"Ratio 2:3, total 25. Smaller part?",10,15,5,20,10
+Aptitude,Medium,Profit on CP100 SP120?,20%,10%,15%,25%,20%
+Aptitude,Medium,LCM of 4 and 6?,12,24,6,18,12
+Aptitude,Medium,HCF of 12 and 18?,6,3,9,12,6
+Aptitude,Medium,Speed=Distance/ ?,Time,Work,Rate,Profit,Time
+Aptitude,Medium,A number doubled is 40. Number?,20,10,30,25,20
+Aptitude,Medium,5 workers finish in 10 days. Work= ?,50 worker-days,15,100,25,50 worker-days
+Aptitude,Hard,A sum doubles in 10 years at SI. Rate?,10%,5%,15%,20%,10%
+Aptitude,Hard,CI on 1000 at 10% for 2 years?,210,200,220,230,210
+Aptitude,Hard,"Boat speed 10 km/h, stream 2 km/h. Downstream?",12,8,10,14,12
+Aptitude,Hard,Probability of head in one toss?,1/2,1/3,1/4,1,1/2
+Aptitude,Hard,Permutation of 3 objects?,6,3,9,12,6
+Aptitude,Hard,Simple interest formula?,PRT/100,PTR,P+R+T,PR/T,PRT/100
+Aptitude,Hard,"If A does work in 10 days, one-day work?",1/10,10,1,1/100,1/10
+Aptitude,Hard,Discount on 1000 at 10%?,100,10,90,110,100
+Aptitude,Hard,Area of rectangle 10x5?,50,25,15,100,50
+Aptitude,Hard,"Mean of 2,4,6,8?",5,4,6,8,5

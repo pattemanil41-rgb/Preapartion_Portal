@@ -1,0 +1,21 @@
+subject,question,option1,option2,option3,option4,correct_answer
+Python,What is Python?,Programming Language,Database,OS,Browser,Programming Language
+Python,Which keyword defines a function?,func,def,function,define,def
+Python,Which data type is mutable?,tuple,string,list,int,list
+Python,What does len() return?,Length,Type,Index,Value,Length
+Python,Which symbol starts a comment?,//,#,/*,--,#
+Python,Which data type stores key-value pairs?,list,tuple,dictionary,set,dictionary
+Python,Which loop repeats while a condition is true?,for,repeat,while,loop,while
+Python,What is the output type of input()?,int,float,str,bool,str
+Python,Which keyword is used for conditions?,if,when,case,switch,if
+Python,Which method adds an item to a list?,insert,append,add,push,append
+DBMS,What does DBMS stand for?,Data Base Management System,Data Backup Management System,Database Mapping System,Data Business Management System,Data Base Management System
+DBMS,Which language is used to query databases?,HTML,SQL,Python,CSS,SQL
+DBMS,Primary key values must be?,Duplicate,Null,Unique,Random,Unique
+DBMS,Which normal form removes partial dependency?,1NF,2NF,3NF,BCNF,2NF
+Aptitude,What is 20% of 200?,20,30,40,50,40
+Aptitude,"If CP=100 and SP=120, profit is?",10%,15%,20%,25%,20%
+Aptitude,"Average of 2,4,6,8?",4,5,6,7,5
+Aptitude,Simple interest on 1000 at 10% for 1 year?,10,100,1000,110,100
+Aptitude,Square root of 144?,10,11,12,13,12
+Aptitude,Ratio 2:3 equals?,2/3,3/2,5/6,1/5,2/3

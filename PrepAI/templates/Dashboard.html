@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PlacePrep AI Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>PrepAI</h2>
+
+        <ul>
+            <li onclick="showSection('profile')">👤 Profile</li>
+            <li onclick="showSection('progress')">📈 Progress</li>
+            <li onclick="showSection('quiz')">📝 Quiz</li>
+            <li onclick="window.location.href='/logout'">
+    🚪 Logout
+</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="welcome">
+            <h1>Hello, {{username}}👋</h1>
+            <p>Welcome back to your Placement Preparation Portal</p>
+        </div>
+
+        <div class="card">
+    <h3>Completed Quizzes</h3>
+    <p>{{ completed_quizzes }}</p>
+</div>
+
+    <div class="card">
+    <h3>Progress</h3>
+    <p>{{ overall_progress }}%</p>
+</div>
+
+<div class="card">
+    <h3>Rank</h3>
+    <p>-</p>
+</div>
+        </div>
+
+        <div class="content-box" id="content">
+            <h2>Dashboard Home</h2>
+            <p>Select an option from the sidebar.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function showSection(section){
+
+    let content = document.getElementById("content");
+
+    if(section === "profile"){
+        content.innerHTML = `
+    <h2>Profile</h2>
+    <p>Name: {{ username }}</p>
+    <p>Email: {{ email }}</p>
+    <p>Course: B.Tech</p>
+`;
+    }
+
+    else if(section === "progress"){
+        content.innerHTML = `
+            <h2>Progress Report</h2>
+            <p>Python : {{ python_score }}%</p>
+            <p>DBMS : {{ dbms_score }}%</p>
+            <p>Aptitude : {{ aptitude_score }}%</p>
+        `;
+    }
+
+    else if(section === "quiz"){
+        content.innerHTML = `
+            <h2>Quiz Section</h2>
+  <button onclick="window.location.href='/quiz/Python'">
+    Python Quiz
+</button>
+
+<button onclick="window.location.href='/quiz/Aptitude'">
+    Aptitude Quiz
+</button>
+
+<button onclick="window.location.href='/quiz/DBMS'">
+    DBMS Quiz
+</button>
+            
+        `;
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<h3>Total Users: {{ total_users }}</h3>
+<h3>Total Questions: {{ total_questions }}</h3>
+<h3>Total Quiz Attempts: {{ total_attempts }}</h3>
+
+<hr>
+
+<button onclick="window.location.href='/add_question_page'">
+    Add Question
+</button>
+
+<button onclick="window.location.href='/upload_csv_page'">
+    Upload CSV
+</button>
+
+<button onclick="window.location.href='/view_questions'">
+    View Questions
+</button>
+
+
+<button onclick="window.location.href='/view_users'">
+    View Users
+</button>
+
+<button onclick="window.location.href='/view_scores'">
+    View Scores
+</button>
+
+
+</body>
+</html>

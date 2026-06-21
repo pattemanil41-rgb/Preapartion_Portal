@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Scores</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+
+<h1>{{ username }}'s Scores</h1>
+
+<table border="1">
+
+<tr>
+    <th>Subject</th>
+    <th>Score</th>
+    <th>Percentage</th>
+</tr>
+
+{% for row in scores %}
+<tr>
+
+    <td>{{ row[0] }}</td>
+
+    <td>{{ row[1] }}/{{ row[2] }}</td>
+
+    <td>{{ ((row[1]/row[2])*100)|round(0) }}%</td>
+
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

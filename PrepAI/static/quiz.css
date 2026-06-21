@@ -1,0 +1,36 @@
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:20px;
+}
+
+.quiz-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.question-box{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.question-box h3{
+    color:#333;
+}
+
+button{
+    background:#4a7cf3;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#345fd1;
+}

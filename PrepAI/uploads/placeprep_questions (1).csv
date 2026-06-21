@@ -1,0 +1,51 @@
+subject,question,difficulty,option1,option2,option3,option4,correct_answer
+Python,Easy,What is Python?,Programming Language,Database,Operating System,Web Server,Programming Language
+Python,Easy,Which keyword defines a function?,func,define,def,function,def
+Python,Easy,Which data type is immutable?,List,Dictionary,Set,Tuple,Tuple
+Python,Easy,What is the output type of input()?,int,str,float,bool,str
+Python,Easy,Which symbol starts a comment?,//,#,/*,--,#
+Python,Easy,Which collection stores key-value pairs?,List,Tuple,Dictionary,Set,Dictionary
+Python,Easy,What does len() return?,Length,Type,Index,Value,Length
+Python,Easy,Which loop repeats while a condition is true?,for,repeat,while,loop,while
+Python,Easy,What is the index of the first element?,1,0,-1,Depends,0
+Python,Easy,Which keyword is used for conditional branching?,if,for,def,try,if
+Python,Medium,What is a list comprehension?,Loop shortcut,Module,Class,Decorator,Loop shortcut
+Python,Medium,Which keyword handles exceptions?,catch,except,error,handle,except
+Python,Medium,What does break do?,Skip iteration,End loop,Restart loop,Pause loop,End loop
+Python,Medium,What does continue do?,Exit loop,Restart program,Skip current iteration,Stop function,Skip current iteration
+Python,Easy,Which function converts to integer?,str(),float(),int(),bool(),int()
+Python,Medium,What is slicing used for?,Delete data,Access parts of sequence,Sort data,Compile code,Access parts of sequence
+Python,Easy,Which module is used for math functions?,random,os,math,sys,math
+Python,Medium,What is a lambda function?,Anonymous function,Module,Class,Loop,Anonymous function
+Python,Medium,What does isinstance() check?,Length,Type relationship,Value,Index,Type relationship
+Python,Easy,Which statement imports a module?,include,require,import,using,import
+Python,Medium,What is PEP 8?,Database,Style guide,Framework,IDE,Style guide
+Python,Easy,What does range(5) generate?,1-5,0-4,0-5,1-4,0-4
+Python,Easy,Which operator checks equality?,=,==,===,!=,==
+Python,Easy,What is the output of type([])?,tuple,dict,list,set,list
+Python,Easy,Which structure stores unique values?,List,Tuple,Set,String,Set
+Python,Medium,What is recursion?,Nested loop,Function calling itself,Class inheritance,Sorting,Function calling itself
+Python,Medium,Which file mode appends data?,r,w,a,x,a
+Python,Hard,What is a decorator?,Function modifier,Loop,Variable,Package,Function modifier
+Python,Medium,What does zip() do?,Compress files,Combine iterables,Sort data,Remove duplicates,Combine iterables
+Python,Easy,Which keyword creates a class?,object,struct,class,new,class
+Python,Medium,What is inheritance?,Data storage,Code reuse mechanism,Loop,Exception,Code reuse mechanism
+Python,Medium,What is __init__()?,Destructor,Constructor,Operator,Module,Constructor
+Python,Hard,What is polymorphism?,Multiple forms of behavior,Sorting,Recursion,Importing,Multiple forms of behavior
+Python,Medium,Which module interacts with OS?,math,sys,os,json,os
+Python,Easy,What does pass do?,Stops execution,Placeholder statement,Returns value,Imports module,Placeholder statement
+Python,Hard,What is a generator?,Special iterator,Class,Module,Decorator,Special iterator
+Python,Hard,Which keyword yields generator values?,return,yield,send,next,yield
+Python,Medium,What is JSON commonly used for?,Image editing,Data exchange,Compilation,Encryption,Data exchange
+Python,Medium,What does dict.get() do?,Deletes key,Gets value safely,Sorts dict,Adds key,Gets value safely
+Python,Easy,Which method adds an item to a list?,insert(),append(),extend(),push(),append()
+Python,Medium,What is the purpose of virtual environments?,Database setup,Isolate dependencies,Debug code,Host apps,Isolate dependencies
+Python,Medium,What does enumerate() return?,Indexes and values,Only indexes,Only values,Dictionary,Indexes and values
+Python,Medium,What is exception handling?,Managing runtime errors,Compiling,Looping,Sorting,Managing runtime errors
+Python,Hard,What does map() do?,Transforms iterable items,Sorts list,Reads files,Creates dict,Transforms iterable items
+Python,Hard,What does filter() do?,Filters iterable items,Sorts data,Creates classes,Imports modules,Filters iterable items
+Python,Medium,Which keyword is used to test exceptions?,try,test,catch,check,try
+Python,Medium,What is unpacking?,Extracting iterable values,Compression,Inheritance,Recursion,Extracting iterable values
+Python,Hard,What does *args collect?,Keyword arguments,Positional arguments,Classes,Modules,Positional arguments
+Python,Hard,What does **kwargs collect?,Keyword arguments,Positional arguments,Lists,Tuples,Keyword arguments
+Python,Hard,What is the GIL?,Global Interpreter Lock,Graphics Interface Layer,General Input Library,Global Import Logic,Global Interpreter Lock
